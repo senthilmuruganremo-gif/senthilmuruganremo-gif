@@ -1,179 +1,151 @@
-# 👋 Hi, I'm Senthil Murugan
+<!-- ⚠️ Replace every YOUR_USERNAME with your actual GitHub username -->
 
-<h3 align="center">💻 Python Full Stack Developer | Computer Science Graduate\</h3>
+<div align="center">
 
-<p align="center">
-&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies)" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b4a55,50:1c2330,100:1a3a6b&height=220&section=header&text=Senthil%20Murugan&fontSize=56&fontColor=00E5FF&animation=fadeIn&fontAlignY=38&desc=Python%20Full%20Stack%20Developer&descAlignY=60&descSize=20&descColor=ffffff" width="100%" />
 
-<p align="center">
-&#x20; <img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=blue&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=blue\&style=for-the-badge)" alt="Profile Views" />
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I'm+Senthil+Murugan;Python+Full+Stack+Developer;B.Sc.+Computer+Science+Graduate;Building+efficient+%26+user-friendly+web+apps" alt="Typing SVG" />
+</a>
 
----
+<br/><br/>
 
-## 🚀 About Me
+![Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=00BCD4&labelColor=1c2330&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&logoColor=00E5FF&color=232B36&labelColor=1c2330)
+![Status](https://img.shields.io/badge/OPEN%20TO-OPPORTUNITIES-00BCD4?style=for-the-badge&labelColor=1c2330)
 
-I'm a passionate **Computer Science Graduate** interested in building modern, responsive, and user-friendly web applications.
+</div>
 
-- 🎓 B.Sc Computer Science Graduate – Loyola College, Vettavalam.
-- 💻 Interested in Python Full Stack Development.
-- 🌱 Currently improving my Python, Backend & Database skills.
-- 🔐 Academic Project: Digital Authentication System.
-- 🛒 Currently working on a Grocery Shopping Website – FreshBasket.
-- 🤝 Interested in learning new technologies and solving real-world problems.
-- 🎯 Goal: To become a professional Full Stack Developer.
+<br/>
 
----
+## ▌About Me
 
-## 🛠️ Technical Skills
+```python
+class SenthilMurugan:
+    role      = "Python Full Stack Developer"
+    education = "B.Sc. Computer Science — Loyola College, Vettavalam (2023–2026)"
+    location  = "Tamil Nadu, India 🇮🇳"
+    languages = ["Tamil (Native)", "English (Fluent)"]
+    currently = "Learning Python Full Stack @ Pumo Technovation"
+```
 
-### 🌐 Frontend Development
+<br/>
 
-<p>
-&#x20; <img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap](https://skillicons.dev/icons?i=html,css,js,bootstrap)" />
-</p>
+## ▌Tech Stack
 
-### ⚙️ Backend Development
-
-<p>
-&#x20; <img src="[https://skillicons.dev/icons?i=python,php](https://skillicons.dev/icons?i=python,php)" />
-</p>
-
-### 🗄️ Database
+### Frontend
 
 <p>
-&#x20; <img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
+<img src="https://img.shields.io/badge/HTML5-Markup-232B36?style=for-the-badge&logo=html5&logoColor=00E5FF&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/CSS3-Styling-232B36?style=for-the-badge&logo=css3&logoColor=00E5FF&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/JavaScript-Interactivity-232B36?style=for-the-badge&logo=javascript&logoColor=00E5FF&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/Bootstrap-Framework-232B36?style=for-the-badge&logo=bootstrap&logoColor=00E5FF&labelColor=1c2330" />
 </p>
 
-### 🔧 Tools & Technologies
+### Backend & Database
 
 <p>
-&#x20; <img src="[https://skillicons.dev/icons?i=git,github,vscode,windows](https://skillicons.dev/icons?i=git,github,vscode,windows)" />
+<img src="https://img.shields.io/badge/Python-Learning-232B36?style=for-the-badge&logo=python&logoColor=00E5FF&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/PHP-Server--side-232B36?style=for-the-badge&logo=php&logoColor=00E5FF&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/MySQL-Database-232B36?style=for-the-badge&logo=mysql&logoColor=00E5FF&labelColor=1c2330" />
 </p>
 
----
+### Tools
 
-## 📂 Projects
+<p>
+<img src="https://img.shields.io/badge/Git-Version%20Control-232B36?style=for-the-badge&logo=git&logoColor=00E5FF&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/GitHub-Collaboration-232B36?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/VS%20Code-Editor-232B36?style=for-the-badge&logo=visualstudiocode&logoColor=00E5FF&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/XAMPP-Local%20Server-232B36?style=for-the-badge&logo=xampp&logoColor=00E5FF&labelColor=1c2330" />
+</p>
 
-### 🔐 1. Digital Authentication System
+<br/>
 
-**Description:** Developed a secure web application for user authentication and management with separate login access for students and staff.
+## ▌Featured Project
 
-**Technologies:**
+<div align="center">
 
-- HTML, CSS, JavaScript
-- PHP & MySQL
-- Bootstrap
-- XAMPP & Visual Studio Code
+### 🔐 Digital Authentication System
 
-**Key Features:**
+*A secure web application for user authentication and management with separate login access for users.*
 
-- User Registration & Login
-- Student and Staff Authentication
-- QR Code Verification
-- OTP Verification
-- Attendance Percentage Viewing
+</div>
 
-### 🛒 2. FreshBasket – Online Grocery Shopping Website
+| | |
+|---|---|
+| 🎨 **Frontend** | HTML, CSS, JavaScript |
+| ⚙️ **Backend** | PHP, MySQL |
+| 🧩 **Framework** | Bootstrap |
+| 🧰 **Tools** | XAMPP, Visual Studio Code |
+| ✨ **Features** | User Registration, Login, Authentication, Data Management |
 
-**Description:** Developing a user-friendly online grocery shopping website to make daily shopping easier and faster.
+<br/>
 
-**Technologies:**
+## ▌Experience & Training
 
-- HTML, CSS, JavaScript
-- Responsive Web Design
+```text
+📍 2025 ─────────────────────────────────────── Present
 
-**Key Features:**
+ ├── 🏢 Web Development Intern  @ Odugaa Tech Pvt. Ltd.
+ │      📅 13 May 2025 – 28 May 2025
+ │      ✔ HTML, CSS, JavaScript, PHP & MySQL
+ │      ✔ Responsive web development & backend integration
+ │
+ └── 📚 Python Full Stack Developer  @ Pumo Technovation
+        [ IN PROGRESS ⏳ ]  frontend, backend, database & deployment
+```
 
-- Product Categories
-- Product Search
-- Shopping Cart
-- Offers & Discounts
-- User-Friendly Interface
+<br/>
 
----
+## ▌Certifications
 
-## 💼 Internship Experience
+- 🐍 **Python Full Stack Developer** — Pumo Technovation *(In Progress)*
+- 🌐 **Web Development Intern** — Odugaa Tech Pvt. Ltd. *(13 May 2025 – 28 May 2025)*
+- 🏭 **Industrial Visit (Web Development)** — CodeBind Technologies, Chennai
 
-### Web Development Intern
+<br/>
 
-**Odugaa Tech Pvt. Ltd.**
-
-📅 13 May 2025 – 28 May 2025
-
-- Successfully completed a Web Development Internship.
-- Gained practical experience in HTML, CSS and JavaScript.
-- Learned PHP and MySQL fundamentals.
-- Practiced responsive web development.
-- Gained knowledge of frontend and backend integration.
-
----
-
-## 📚 Training & Education
-
-### 🐍 Python Full Stack Developer
-
-**Pumo Technovation | Currently In Progress**
-
-Currently learning:
-
-- Frontend Development
-- Python Programming
-- Backend Development
-- Database Management
-- Full Stack Application Development
-- Deployment Technologies
-
-### 🎓 Education
-
-**B.Sc Computer Science**
-Loyola College, Vettavalam | 2023 – 2026
-
----
-
-## 🏆 Certifications & Activities
-
-- 🏅 Python Full Stack Developer Training – Pumo Technovation (In Progress).
-- 🏅 Web Development Internship – Odugaa Tech Pvt. Ltd.
-- 🏅 Industrial Visit – CodeBind Technologies, Chennai (Web Development).
-
----
-
-## 💪 Strengths
-
-- ⚡ Quick Learner
-- 🧠 Problem-Solving Skills
-- 🔍 Analytical Thinking
-- 💬 Communication Skills
-- 🤝 Teamwork
-- 🎯 Self-Motivated
-
----
-
-## 🌐 Languages
-
-- Tamil – Native
-- English – Fluent
-
----
-
-## 📊 GitHub Statistics
+## ▌Strengths
 
 <p align="center">
-&#x20; <img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; <img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
+<img src="https://img.shields.io/badge/⚡-Quick%20Learner-232B36?style=for-the-badge&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/🧠-Problem%20Solving-232B36?style=for-the-badge&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/🤝-Communication%20%26%20Teamwork-232B36?style=for-the-badge&labelColor=1c2330" />
+<img src="https://img.shields.io/badge/🎯-Self%20Motivated-232B36?style=for-the-badge&labelColor=1c2330" />
 </p>
 
-<p align="center">
-&#x20; <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-</p>
+<br/>
 
----
+## ▌GitHub Stats
 
-## 📫 Connect With Me
+<div align="center">
 
-<p align="left">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=1c2330&title_color=00E5FF&icon_color=00E5FF&text_color=ffffff" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=1c2330&title_color=00E5FF&text_color=ffffff" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=1c2330&ring=00E5FF&fire=00BCD4&currStreakLabel=00E5FF&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=9aa4b2" />
+
+</div>
+
+<br/>
+
+## ▌Let's Connect
+
+<div align="center">
+
+[![Gmail](https://img.shields.io/badge/Gmail-senthilmuruganremo@gmail.com-232B36?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=1c2330)](mailto:senthilmuruganremo@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-232B36?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=1c2330)](https://www.linkedin.com/in/YOUR_LINKEDIN)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-232B36?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=1c2330)](https://github.com/YOUR_USERNAME)
+
+<br/>
+
+*"Code. Learn. Build. Repeat."* 🔁
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a6b,50:1c2330,100:0b4a55&height=120&section=footer" width="100%" />
+
+</div>
 &#x20; <a href="mailto\:senthilmuruganremo\@gmail.com">
 &#x20;   <img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
 &#x20; </a>
