@@ -6,9 +6,9 @@
 &#x20; <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies)" alt="Typing SVG" />
 </p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=blue&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=blue\&style=for-the-badge)" alt="Profile Views" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=blue&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=blue\&style=for-the-badge)" alt="Profile Views" />
+</p>
 
 ---
 
@@ -30,27 +30,27 @@ I'm a passionate **Computer Science Graduate** interested in building modern, re
 
 ### 🌐 Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap](https://skillicons.dev/icons?i=html,css,js,bootstrap)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap](https://skillicons.dev/icons?i=html,css,js,bootstrap)" />
+</p>
 
 ### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,php](https://skillicons.dev/icons?i=python,php)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=python,php](https://skillicons.dev/icons?i=python,php)" />
+</p>
 
 ### 🗄️ Database
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
+</p>
 
 ### 🔧 Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,windows](https://skillicons.dev/icons?i=git,github,vscode,windows)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=git,github,vscode,windows](https://skillicons.dev/icons?i=git,github,vscode,windows)" />
+</p>
 
 ---
 
@@ -160,24 +160,24 @@ Loyola College, Vettavalam | 2023 – 2026
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+&#x20; <img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; <img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+</p>
 
 ---
 
 ## 📫 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="mailto\:senthilmuruganremo\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="left">
+&#x20; <a href="mailto\:senthilmuruganremo\@gmail.com">
+&#x20;   <img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; </a>
+</p>
 
 📧 **Email:** [senthilmuruganremo@gmail.com](mailto\:senthilmuruganremo@gmail.com)
 
@@ -185,9 +185,9 @@ Loyola College, Vettavalam | 2023 – 2026
 
 ## 💡 My Developer Journey
 
-\<h3 align="center">"Learning Every Day. Building Every Day. Growing Every Day." 🚀\</h3>
+<h3 align="center">"Learning Every Day. Building Every Day. Growing Every Day." 🚀\</h3>
 
-\<p align="center">   \<b>Thank you for visiting my GitHub profile!\</b> \</p>
+<p align="center">   \<b>Thank you for visiting my GitHub profile!\</b> \</p>
 
-\<p align="center">   ⭐ Keep Learning | ⭐ Keep Building | ⭐ Keep Growing \</p>
+<p align="center">   ⭐ Keep Learning | ⭐ Keep Building | ⭐ Keep Growing \</p>
 
