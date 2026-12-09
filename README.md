@@ -75,9 +75,9 @@ class SenthilMurugan:
 
 ## 💡 My Developer Journey
 
-<h3 align="center">"Learning Every Day. Building Every Day. Growing Every Day." 🚀\</h3>
+<h3 align="center">"Learning Every Day. Building Every Day. Growing Every Day." 🚀</h3>
 
-<p align="center">   \<b>Thank you for visiting my GitHub profile!\</b> \</p>
+<p align="center">   <b>Thank you for visiting my GitHub profile!</b> </p>
 
-<p align="center">   ⭐ Keep Learning | ⭐ Keep Building | ⭐ Keep Growing \</p>
+<p align="center">   ⭐ Keep Learning | ⭐ Keep Building | ⭐ Keep Growing </p>
 
