@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Senthil Murugan
 
-\<h3 align="center">💻 Python Full Stack Developer | Computer Science Graduate\</h3>
+<h3 align="center">💻 Python Full Stack Developer | Computer Science Graduate\</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies)" alt="Typing SVG" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies)" alt="Typing SVG" />
+</p>
 
 \<p align="center">
 &#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=blue&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=blue\&style=for-the-badge)" alt="Profile Views" />
