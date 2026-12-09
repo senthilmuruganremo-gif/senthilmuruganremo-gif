@@ -1,135 +1,193 @@
-👋 Hi, I'm Senthil Murugan!
+# 👋 Hi, I'm Senthil Murugan
 
-💻 Python Full Stack Developer | Computer Science Graduate
+\<h3 align="center">💻 Python Full Stack Developer | Computer Science Graduate\</h3>
 
-I'm a motivated Computer Science graduate passionate about programming and web development. Currently learning Python Full Stack Development and improving my skills in frontend, backend, databases, and deployment technologies.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Python+Full+Stack+Developer;Computer+Science+Graduate;Web+Development+Enthusiast;Always+Learning+New+Technologies)" alt="Typing SVG" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=blue&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=blue\&style=for-the-badge)" alt="Profile Views" />
+\</p>
 
 ---
 
-🚀 About Me
+## 🚀 About Me
+
+I'm a passionate **Computer Science Graduate** interested in building modern, responsive, and user-friendly web applications.
 
 - 🎓 B.Sc Computer Science Graduate – Loyola College, Vettavalam.
 - 💻 Interested in Python Full Stack Development.
-- 🌱 Currently learning Python, Backend Development & Database Management.
-- 🔭 Academic Project: Digital Authentication System.
-- 🤝 Interested in building efficient and user-friendly web applications.
-- 🎯 Goal: To become a skilled Full Stack Developer.
+- 🌱 Currently improving my Python, Backend & Database skills.
+- 🔐 Academic Project: Digital Authentication System.
+- 🛒 Currently working on a Grocery Shopping Website – FreshBasket.
+- 🤝 Interested in learning new technologies and solving real-world problems.
+- 🎯 Goal: To become a professional Full Stack Developer.
 
 ---
 
-🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-Frontend
+### 🌐 Frontend Development
 
-- HTML
-- CSS
-- JavaScript
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap](https://skillicons.dev/icons?i=html,css,js,bootstrap)" />
+\</p>
+
+### ⚙️ Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,php](https://skillicons.dev/icons?i=python,php)" />
+\</p>
+
+### 🗄️ Database
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
+\</p>
+
+### 🔧 Tools & Technologies
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,windows](https://skillicons.dev/icons?i=git,github,vscode,windows)" />
+\</p>
+
+---
+
+## 📂 Projects
+
+### 🔐 1. Digital Authentication System
+
+**Description:** Developed a secure web application for user authentication and management with separate login access for students and staff.
+
+**Technologies:**
+
+- HTML, CSS, JavaScript
+- PHP & MySQL
 - Bootstrap
+- XAMPP & Visual Studio Code
 
-Backend
+**Key Features:**
 
-- Python (Basics)
-- PHP
+- User Registration & Login
+- Student and Staff Authentication
+- QR Code Verification
+- OTP Verification
+- Attendance Percentage Viewing
 
-Database
+### 🛒 2. FreshBasket – Online Grocery Shopping Website
 
-- MySQL
+**Description:** Developing a user-friendly online grocery shopping website to make daily shopping easier and faster.
 
-Tools
+**Technologies:**
 
-- Git & GitHub
-- Visual Studio Code
-- XAMPP
+- HTML, CSS, JavaScript
+- Responsive Web Design
 
----
+**Key Features:**
 
-📂 Academic Project
-
-🔐 Digital Authentication System
-
-Developed a secure web application for user authentication and management with separate login access for users.
-
-Technologies Used:
-
-- Frontend: HTML, CSS, JavaScript
-- Backend: PHP
-- Database: MySQL
-- Framework: Bootstrap
-- Tools: XAMPP, Visual Studio Code
-
-Features:
-
-- User Registration
-- User Login
-- Authentication
-- Data Management
+- Product Categories
+- Product Search
+- Shopping Cart
+- Offers & Discounts
+- User-Friendly Interface
 
 ---
 
-💼 Internship Experience
+## 💼 Internship Experience
 
-Web Development Intern
+### Web Development Intern
 
-Odugaa Tech Pvt. Ltd.
+**Odugaa Tech Pvt. Ltd.**
 
 📅 13 May 2025 – 28 May 2025
 
 - Successfully completed a Web Development Internship.
-- Gained hands-on experience in HTML, CSS, JavaScript, PHP and MySQL.
-- Learned responsive web development and backend integration.
+- Gained practical experience in HTML, CSS and JavaScript.
+- Learned PHP and MySQL fundamentals.
+- Practiced responsive web development.
+- Gained knowledge of frontend and backend integration.
 
 ---
 
-📚 Training
+## 📚 Training & Education
 
-Python Full Stack Developer
+### 🐍 Python Full Stack Developer
 
-Pumo Technovation | Currently In Progress
+**Pumo Technovation | Currently In Progress**
 
-Learning:
+Currently learning:
 
 - Frontend Development
+- Python Programming
 - Backend Development
 - Database Management
+- Full Stack Application Development
 - Deployment Technologies
-- Full Stack Web Application Development
+
+### 🎓 Education
+
+**B.Sc Computer Science**
+Loyola College, Vettavalam | 2023 – 2026
 
 ---
 
-🏆 Certifications & Activities
+## 🏆 Certifications & Activities
 
-- Python Full Stack Developer – Pumo Technovation (In Progress)
-- Web Development Intern – Odugaa Tech Pvt. Ltd.
-- Industrial Visit (Web Development) – CodeBind Technologies, Chennai.
-
----
-
-💪 Strengths
-
-- Quick Learner
-- Problem-Solving Skills
-- Analytical Thinking
-- Communication Skills
-- Teamwork
-- Self-Motivated
+- 🏅 Python Full Stack Developer Training – Pumo Technovation (In Progress).
+- 🏅 Web Development Internship – Odugaa Tech Pvt. Ltd.
+- 🏅 Industrial Visit – CodeBind Technologies, Chennai (Web Development).
 
 ---
 
-🌐 Languages
+## 💪 Strengths
+
+- ⚡ Quick Learner
+- 🧠 Problem-Solving Skills
+- 🔍 Analytical Thinking
+- 💬 Communication Skills
+- 🤝 Teamwork
+- 🎯 Self-Motivated
+
+---
+
+## 🌐 Languages
 
 - Tamil – Native
 - English – Fluent
 
 ---
 
-📫 Connect With Me
+## 📊 GitHub Statistics
 
-📧 Email: senthilmuruganremo@gmail.com
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
-💡 My Developer Journey
+## 📫 Connect With Me
 
-"Learning every day, building every day, growing every day." 🚀
+\<p align="left">
+&#x20; \<a href="mailto\:senthilmuruganremo\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-⭐ Thanks for visiting my GitHub profile!
+📧 **Email:** [senthilmuruganremo@gmail.com](mailto\:senthilmuruganremo@gmail.com)
+
+---
+
+## 💡 My Developer Journey
+
+\<h3 align="center">"Learning Every Day. Building Every Day. Growing Every Day." 🚀\</h3>
+
+\<p align="center">   \<b>Thank you for visiting my GitHub profile!\</b> \</p>
+
+\<p align="center">   ⭐ Keep Learning | ⭐ Keep Building | ⭐ Keep Growing \</p>
+
